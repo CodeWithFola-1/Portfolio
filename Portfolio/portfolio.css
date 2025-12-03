@@ -1,0 +1,109 @@
+body {
+  margin: 0;
+  background-color: black;
+  font-family: 'Poppins', sans-serif;
+}
+
+nav {
+  color: grey;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: rgb(40, 40, 40);
+  padding: 0 60px;
+  height: 60px;
+  width: 1000px;
+  margin-left: 120px;
+  border-radius: 5px;
+}
+
+.nav-links {
+  display: flex;
+  gap: 40px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-links li {
+  cursor: pointer;
+  transition: color 0.3s;
+}
+
+.nav-links li:hover {
+  color: white;
+}
+
+.social-icons {
+  display: flex;
+  gap: 25px;
+}
+
+.social-icons a {
+  color: grey;
+  text-decoration: none;
+  font-size: 18px;
+  transition: color 0.3s;
+}
+
+.social-icons a:hover {
+  color: white;
+}
+
+.name{
+    margin-top: 65px;
+    padding-left: 170px;
+    font-size: 20px;
+}
+
+p{
+    padding-left: 170px;
+}
+
+.btn{
+  width: 270px;
+  height: 50px;
+  background-color: rgb(31, 255, 31);
+  color: black;
+  border: none;
+  padding: 12px 28px;
+  font-size: 15px;
+  font-weight: 600;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 0 15px green;
+  margin-left: 170px;
+}
+
+.btn2{
+    width: 110px;
+    height: 45px;
+    border: 1px solid gray;
+    color: rgb(110, 110, 110);
+    justify-content: center;
+}
+
+.inner{
+    padding-left: 15px;
+    margin-top: 13px;
+}
+
+.buttons{
+    display: flex;
+    gap: 30px;
+    padding-left: 170px;
+}
+
+.pic{
+    display: flex;
+    margin-left: 10;
+}
+
+.pic3{
+    margin-left: 200px;
+}
+
+img{
+    border-radius: 170px;
+}
